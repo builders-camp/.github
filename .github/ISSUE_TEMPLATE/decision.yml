@@ -1,0 +1,45 @@
+name: 🤔 Decision
+description: Something to discuss and decide before any work happens
+title: "[Decision] "
+labels: ["decision"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: The question
+      description: What are we deciding? Frame it as a question.
+      placeholder: e.g. Should we replace Product Ops week with Prioritisation & Roadmapping?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: What's the background? What constraints matter?
+    validations:
+      required: true
+  - type: textarea
+    id: options
+    attributes:
+      label: Options on the table
+      description: List the realistic options. Skip if it's truly open-ended.
+      placeholder: |
+        1. Keep Product Ops as planned
+        2. Replace with Prioritisation & Roadmapping
+        3. Add P&R as bonus content, keep Product Ops
+    validations:
+      required: false
+  - type: input
+    id: needs
+    attributes:
+      label: Decision owner
+      description: Who needs to weigh in or sign off? (e.g. André, both of us)
+    validations:
+      required: false
+  - type: input
+    id: by
+    attributes:
+      label: Needed by
+      description: Optional deadline.
+    validations:
+      required: false

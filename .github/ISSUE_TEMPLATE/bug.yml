@@ -1,0 +1,26 @@
+name: 🐛 Bug
+description: Something is broken or behaving unexpectedly
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What's broken?
+      description: One or two sentences. What did you expect, what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: How to reproduce
+      description: Steps, URL, or screenshot. Skip if obvious.
+    validations:
+      required: false
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: Which repo, page, or environment? (e.g. website / production, platform / staging)
+    validations:
+      required: false

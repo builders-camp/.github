@@ -1,0 +1,46 @@
+name: 📚 Content
+description: Lesson, copy, instructor materials, challenges, marketing content
+title: "[Content] "
+labels: ["content"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of content
+      options:
+        - Lesson / micro-lesson
+        - Challenge
+        - Marketing copy (site, email, social)
+        - Instructor materials
+        - Mentor materials
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What needs to be created or updated
+      description: One or two sentences.
+    validations:
+      required: true
+  - type: input
+    id: program
+    attributes:
+      label: Program / week
+      description: e.g. Product MBA Week 4 — AI Product Management. Skip if not program-specific.
+    validations:
+      required: false
+  - type: input
+    id: notion
+    attributes:
+      label: Notion link
+      description: Link to the Notion page where this lives or will live.
+    validations:
+      required: false
+  - type: input
+    id: deadline
+    attributes:
+      label: Needed by
+      description: Optional. Date or "before week X starts".
+    validations:
+      required: false

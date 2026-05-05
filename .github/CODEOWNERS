@@ -1,0 +1,7 @@
+# Default reviewers for any PR in any repo that inherits this file.
+# Per-repo CODEOWNERS overrides this when present.
+#
+# At two people, the goal isn't restriction — it's making sure every PR
+# gets auto-assigned to someone so nothing sits unowned.
+
+* @tadeu-username @andre-username

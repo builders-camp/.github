@@ -1,0 +1,19 @@
+name: 🧹 Chore
+description: Maintenance, refactor, dependency updates, cleanup
+title: "[Chore] "
+labels: ["chore"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What needs doing
+      description: One or two sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why now
+      description: Optional. Useful if it's not obvious why this matters.
+    validations:
+      required: false

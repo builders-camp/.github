@@ -1,0 +1,37 @@
+name: ✨ Feature
+description: New functionality to build
+title: "[Feature] "
+labels: ["feature"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What are we building?
+      description: One or two sentences describing the feature.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: What problem does this solve? Who benefits?
+    validations:
+      required: true
+  - type: textarea
+    id: done
+    attributes:
+      label: Done when
+      description: How do we know it's finished? A short checklist works well.
+      placeholder: |
+        - [ ] User can do X
+        - [ ] Y is visible on the page
+        - [ ] Tested on mobile
+    validations:
+      required: false
+  - type: input
+    id: notion
+    attributes:
+      label: Notion link
+      description: Link to the Notion page if there's a bigger plan behind this.
+    validations:
+      required: false
